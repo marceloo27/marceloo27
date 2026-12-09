@@ -73,7 +73,7 @@ I like understanding how systems work under the hood, turning ideas into real pr
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=f4f7ff&labelColor=0b1020&color=7ab8ff)](https://www.linkedin.com/in/marcelo-carlos-de-carvalho-b5749a3a9/)
 [![GitHub](https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=f4f7ff&labelColor=0b1020&color=7cf5c8)](https://github.com/marceloo27)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=githubpages&logoColor=f4f7ff&labelColor=0b1020&color=7ab8ff)](https://marceloo27.github.io/)
+
 
 </div>
 
