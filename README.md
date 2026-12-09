@@ -44,17 +44,11 @@ I like understanding how systems work under the hood, turning ideas into real pr
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=marceloo27&show_icons=true&hide_border=true&bg_color=0b1020&title_color=7cf5c8&icon_color=7ab8ff&text_color=f4f7ff&count_private=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=marceloo27&layout=compact&hide_border=true&bg_color=0b1020&title_color=7cf5c8&text_color=f4f7ff" height="170" alt="Top languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=marceloo27&hide_border=true&background=0b1020&ring=7cf5c8&fire=ff8a7a&currStreakNum=f4f7ff&sideNums=f4f7ff&currStreakLabel=7cf5c8&sideLabels=f4f7ff&dates=9aa3bd" alt="Contribution streak" />
 
 </div>
 
 </details>
-
 <details open>
 <summary><b>▸ My contributions, eaten by a snake 🐍</b></summary>
 
