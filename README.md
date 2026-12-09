@@ -37,20 +37,8 @@ I like understanding how systems work under the hood, turning ideas into real pr
 
 </details>
 
-<details open>
-<summary><b>▸ GitHub stats</b></summary>
 
-<br/>
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=marceloo27&hide_border=true&background=0b1020&ring=7cf5c8&fire=ff8a7a&currStreakNum=f4f7ff&sideNums=f4f7ff&currStreakLabel=7cf5c8&sideLabels=f4f7ff&dates=9aa3bd" alt="Contribution streak" />
-
-</div>
-
-</details>
-<details open>
-<summary><b>▸ My contributions, eaten by a snake 🐍</b></summary>
+<summary><b>▸ My contributions</b></summary>
 
 <br/>
 
