@@ -37,16 +37,16 @@ I like understanding how systems work under the hood, turning ideas into real pr
 
 </details>
 
-
+<details open>
 <summary><b>▸ My contributions</b></summary>
 
 <br/>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marceloo27/marceloo27/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marceloo27/marceloo27/output/github-snake.svg" />
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/marceloo27/marceloo27/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/marceloo27/marceloo27/output/snake-mint-dark.svg?v=5" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/marceloo27/marceloo27/output/snake-mint-light.svg?v=5" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/marceloo27/marceloo27/output/snake-mint-dark.svg?v=5" width="100%" />
   </picture>
 </div>
 
