@@ -9,33 +9,22 @@
 
 ## About me
 
-I'm **Marcelo**, a **Computer Science** student at **São Paulo Tech School**.
+I'm **Marcelo**, a **Computer Science** student at **São Paulo Tech School**, based in São Paulo, Brazil.
 
-I like understanding how systems work under the hood, turning ideas into real projects, and chasing problems where the answer is not obvious. I'm always looking for people to learn and build with.
+I like understanding how systems work under the hood, turning ideas into real projects, and chasing problems where the answer is not obvious. I'm always looking for people to learn and build with, and I'm open to projects, internships and collaborations.
 
 <img src="divider.svg" width="100%" alt="" />
 
 ## Skills
 
 <div align="center">
-  <img src="skills.svg" width="100%" alt="Python, Java, JavaScript, SQL, HTML and CSS, Git and GitHub, Linux, Node.js" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,mysql,html,css,tailwind,nodejs,git,github,linux,docker,aws&theme=dark&perline=13" alt="Python, Java, JavaScript, SQL, HTML, CSS, Tailwind CSS, Node.js, Git, GitHub, Linux, Docker, AWS" />
+  <br/><br/>
+  <img src="https://img.shields.io/badge/Pandas-0b1020?style=for-the-badge&logo=pandas&logoColor=7cf5c8&labelColor=0b1020&color=7cf5c8" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-0b1020?style=for-the-badge&logo=numpy&logoColor=7ab8ff&labelColor=0b1020&color=7ab8ff" alt="NumPy" />
 </div>
 
 <img src="divider.svg" width="100%" alt="" />
-
-<details open>
-<summary><b>▸ Quick facts</b></summary>
-
-<br/>
-
-| | |
-|:--|:--|
-| 🎓 **Studying** | Computer Science at São Paulo Tech School |
-| 📍 **Based in** | São Paulo, Brazil |
-| 🎯 **Focus** | Software development and problem solving |
-| 🤝 **Open to** | Projects, internships and collaborations |
-
-</details>
 
 <details open>
 <summary><b>▸ My contributions</b></summary>
@@ -61,7 +50,6 @@ I like understanding how systems work under the hood, turning ideas into real pr
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=f4f7ff&labelColor=0b1020&color=7ab8ff)](https://www.linkedin.com/in/marcelo-carlos-de-carvalho-b5749a3a9/)
 [![GitHub](https://img.shields.io/badge/GitHub-0b1020?style=for-the-badge&logo=github&logoColor=f4f7ff&labelColor=0b1020&color=7cf5c8)](https://github.com/marceloo27)
-
 
 </div>
 
