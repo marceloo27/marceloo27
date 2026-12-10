@@ -20,8 +20,6 @@ I like understanding how systems work under the hood, turning ideas into real pr
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,mysql,html,css,tailwind,nodejs,git,github,linux,docker,aws&theme=dark&perline=13" alt="Python, Java, JavaScript, SQL, HTML, CSS, Tailwind CSS, Node.js, Git, GitHub, Linux, Docker, AWS" />
   <br/><br/>
-  <img src="https://img.shields.io/badge/Pandas-0b1020?style=for-the-badge&logo=pandas&logoColor=7cf5c8&labelColor=0b1020&color=7cf5c8" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-0b1020?style=for-the-badge&logo=numpy&logoColor=7ab8ff&labelColor=0b1020&color=7ab8ff" alt="NumPy" />
 </div>
 
 <img src="divider.svg" width="100%" alt="" />
