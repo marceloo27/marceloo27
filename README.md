@@ -18,7 +18,7 @@ I like understanding how systems work under the hood, turning ideas into real pr
 ## Skills
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,mysql,html,css,tailwind,nodejs,git,github,linux,docker,aws&theme=dark&perline=13" alt="Python, Java, JavaScript, SQL, HTML, CSS, Tailwind CSS, Node.js, Git, GitHub, Linux, Docker, AWS" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,r,mysql,html,css,tailwind,nodejs,git,github,linux,docker,aws&theme=dark&perline=14" alt="Python, Java, JavaScript, R, SQL, HTML, CSS, Tailwind CSS, Node.js, Git, GitHub, Linux, Docker, AWS" />
   <br/><br/>
 </div>
 
